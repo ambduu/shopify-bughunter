@@ -1,0 +1,10 @@
+<h1>Results for "{{ search.terms }}"</h1>
+<p>Safe: {{ search.terms | escape }}</p>
+<img src="{{ product.featured_image | img_url: '2048x' }}">
+{{ section.settings.hero | image_url | image_tag }}
+<div class="close" onclick="closeIt()">x</div>
+<style>.btn:focus { outline: none; }</style>
+{% schema %}
+{ "name": "Search", "settings": [ { "type": "range", "id": "cols", "min": 1, "max": 5, "step": 2, "default": 4, "label": "Cols" } ],
+  "blocks": [ { "type": "x", "name": "X", "settings": [] } ] }
+{% endschema %}

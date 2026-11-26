@@ -1,0 +1,12 @@
+{
+  "name": "shopify-bughunter",
+  "version": "0.1.0",
+  "description": "Find what's broken and slow in your Shopify theme. Bug scanner + PageSpeed 'why is my store slow' analysis with Shopify-specific fixes.",
+  "bin": { "shopify-bughunter": "bin/cli.js" },
+  "files": ["bin", "engine"],
+  "scripts": { "test": "node tests/run.js" },
+  "keywords": ["shopify", "liquid", "theme-check", "pagespeed", "lighthouse", "core-web-vitals", "security", "claude-code"],
+  "repository": { "type": "git", "url": "git+https://github.com/ambduu/shopify-bughunter.git" },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

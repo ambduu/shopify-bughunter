@@ -1,0 +1,65 @@
+{
+  "_comment": "Synthetic PageSpeed Insights v5 response for tests — not real data from any store.",
+  "id": "https://example-store.myshopify.com/",
+  "loadingExperience": {
+    "overall_category": "SLOW",
+    "metrics": {
+      "LARGEST_CONTENTFUL_PAINT_MS": { "percentile": 4200, "category": "SLOW" },
+      "INTERACTION_TO_NEXT_PAINT": { "percentile": 380, "category": "AVERAGE" },
+      "CUMULATIVE_LAYOUT_SHIFT_SCORE": { "percentile": 18, "category": "AVERAGE" }
+    }
+  },
+  "lighthouseResult": {
+    "finalDisplayedUrl": "https://example-store.myshopify.com/",
+    "lighthouseVersion": "12.6.0",
+    "fetchTime": "2026-11-26T13:00:00.000Z",
+    "configSettings": { "formFactor": "mobile" },
+    "categories": { "performance": { "score": 0.34 } },
+    "audits": {
+      "largest-contentful-paint": { "numericValue": 6100 },
+      "first-contentful-paint": { "numericValue": 2900 },
+      "total-blocking-time": { "numericValue": 1450 },
+      "cumulative-layout-shift": { "numericValue": 0.21 },
+      "speed-index": { "numericValue": 7400 },
+      "server-response-time": { "numericValue": 920 },
+      "dom-size": { "numericValue": 3120 },
+      "total-byte-weight": { "numericValue": 5800000 },
+      "lcp-lazy-loaded": { "score": 0 },
+      "largest-contentful-paint-element": { "details": { "type": "list", "items": [ { "type": "table", "items": [ { "node": { "type": "node", "nodeLabel": "Hero slideshow image", "snippet": "<img src=\"//example-store.myshopify.com/cdn/shop/files/hero.jpg?v=1&width=3000\" loading=\"lazy\" class=\"slideshow__image\">" } } ] } ] } },
+      "bootup-time": { "details": { "items": [
+        { "url": "https://cdn.judge.me/widget_preloader.js", "total": 620, "scripting": 540 },
+        { "url": "https://connect.facebook.net/en_US/fbevents.js", "total": 410, "scripting": 380 },
+        { "url": "https://www.googletagmanager.com/gtm.js?id=GTM-XXXX", "total": 390, "scripting": 350 },
+        { "url": "https://cdn.shopify.com/extensions/0a1b2c3d/1.2.0/assets/pagefly-main.js", "total": 360, "scripting": 300 },
+        { "url": "https://example-store.myshopify.com/cdn/shop/t/12/assets/global.js?v=1", "total": 210, "scripting": 160 },
+        { "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.shop.js", "total": 150, "scripting": 120 },
+        { "url": "https://code.tidio.co/abc.js", "total": 300, "scripting": 260 }
+      ] } },
+      "network-requests": { "details": { "items": [
+        { "url": "https://cdn.judge.me/widget_preloader.js", "transferSize": 98000 },
+        { "url": "https://example-store.myshopify.com/cdn/shop/files/hero.jpg?v=1&width=3000", "transferSize": 1450000 },
+        { "url": "https://example-store.myshopify.com/cdn/shop/t/12/assets/jquery-3.6.0.min.js", "transferSize": 31000 },
+        { "url": "https://code.tidio.co/abc.js", "transferSize": 240000 }
+      ] } },
+      "third-party-summary": { "details": { "items": [
+        { "entity": "Judge.me", "transferSize": 180000, "blockingTime": 310, "subItems": { "items": [ { "url": "https://cdn.judge.me/widget_preloader.js", "blockingTime": 310 } ] } },
+        { "entity": "Facebook", "transferSize": 95000, "blockingTime": 180, "subItems": { "items": [ { "url": "https://connect.facebook.net/en_US/fbevents.js", "blockingTime": 180 } ] } }
+      ] } },
+      "render-blocking-resources": { "details": { "overallSavingsMs": 1350, "items": [
+        { "url": "https://example-store.myshopify.com/cdn/shop/t/12/assets/jquery-3.6.0.min.js", "wastedMs": 480 },
+        { "url": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;700", "wastedMs": 620 },
+        { "url": "https://example-store.myshopify.com/cdn/shop/t/12/assets/base.css?v=2", "wastedMs": 250 }
+      ] } },
+      "uses-responsive-images": { "details": { "items": [
+        { "url": "https://example-store.myshopify.com/cdn/shop/files/hero.jpg?v=1&width=3000", "wastedBytes": 1200000 },
+        { "url": "https://example-store.myshopify.com/cdn/shop/products/tee.png?v=3", "wastedBytes": 220000 }
+      ] } },
+      "offscreen-images": { "details": { "items": [ { "url": "https://example-store.myshopify.com/cdn/shop/files/footer-banner.gif", "wastedBytes": 640000 } ] } },
+      "unused-javascript": { "details": { "items": [
+        { "url": "https://www.googletagmanager.com/gtm.js?id=GTM-XXXX", "wastedBytes": 160000 },
+        { "url": "https://cdn.judge.me/widget_preloader.js", "wastedBytes": 70000 }
+      ] } },
+      "layout-shift-elements": { "details": { "items": [ { "node": { "type": "node", "nodeLabel": "div.jdgm-prev-badge — review stars" } }, { "node": { "type": "node", "nodeLabel": "Klarna on-site messaging placement" } } ] } }
+    }
+  }
+}

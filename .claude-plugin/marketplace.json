@@ -1,0 +1,11 @@
+{
+  "name": "shopify-bughunter",
+  "owner": { "name": "Amrit (ambduu)", "url": "https://github.com/ambduu" },
+  "plugins": [
+    {
+      "name": "shopify-bughunter",
+      "source": "./",
+      "description": "Shopify theme bug hunting + 'why is my store slow' analysis for Claude Code."
+    }
+  ]
+}

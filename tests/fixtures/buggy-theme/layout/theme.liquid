@@ -1,0 +1,14 @@
+<!doctype html>
+<html>
+<head>
+  <script src="{{ 'jquery-3.6.0.min.js' | asset_url }}"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins" rel="stylesheet">
+  {{ content_for_header }}
+</head>
+<body>
+  {% render 'judgeme_widgets' %}
+  {% include 'header-extra' %}
+  <main>{{ content_for_layout }}</main>
+  <a href="https://instagram.com/mystore" target="_blank">Instagram</a>
+</body>
+</html>

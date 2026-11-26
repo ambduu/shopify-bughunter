@@ -1,0 +1,10 @@
+{
+  "name": "shopify-bughunter",
+  "version": "0.1.0",
+  "description": "Find what's broken and slow in a Shopify store: theme bug scanner (Liquid, security, app leftovers, a11y, SEO) + 'why is my store slow' PageSpeed analysis, with Shopify-specific fixes.",
+  "author": { "name": "Amrit (ambduu)", "url": "https://github.com/ambduu" },
+  "homepage": "https://github.com/ambduu/shopify-bughunter",
+  "repository": "https://github.com/ambduu/shopify-bughunter",
+  "license": "MIT",
+  "keywords": ["shopify", "liquid", "theme", "performance", "pagespeed", "security", "audit", "core-web-vitals"]
+}
