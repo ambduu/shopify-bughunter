@@ -7,6 +7,8 @@
 A Claude Code plugin + zero-dependency CLI that hunts bugs in Shopify themes and explains *why a store is slow*,
 naming the app, pixel or theme file responsible.
 
+[**Questions? Ask in Discussions**](https://github.com/ambduu/shopify-bughunter/discussions)
+
 </div>
 
 ---
@@ -116,6 +118,10 @@ and use `--from lh.json`.
 
 Tested against Shopify's own Dawn theme to keep false positives low (Dawn scores 82/100 — mostly
 defence-in-depth escaping and full-size icon images). Run the tests with `npm test`.
+
+## Questions & help
+
+Not sure what a finding means, or think it's a false positive? [Ask in Discussions](https://github.com/ambduu/shopify-bughunter/discussions/categories/q-a). Paste the finding (or the `speed` output) and your theme name.
 
 ## Contributing
 
