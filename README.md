@@ -139,6 +139,11 @@ If this saved you a debugging session, a ⭐ helps other Shopify devs find it.
 - [shopify-blocks](https://github.com/ambduu/shopify-blocks) — copy-paste sections for Shopify themes
 - [Shopify Theme Check](https://github.com/Shopify/theme-tools) — Shopify's official linter (use both!)
 
+## Need custom Shopify work?
+
+This project comes from the brewhouse at **[codebrew](https://codebrew.pt)**: Shopify & Shopify Plus development from Portugal: custom themes, Checkout UI extensions, Shopify Functions, speed and CRO.
+[Hire a Shopify developer →](https://codebrew.pt/hire-shopify-developer.html)
+
 ## License
 
 [MIT](LICENSE) © Amrit (ambduu)
